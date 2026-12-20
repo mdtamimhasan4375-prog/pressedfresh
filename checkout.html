@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout · PressedFresh</title><meta name="description" content="Pickup or delivery checkout for your PressedFresh order, with promo codes and loyalty stamps.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍊</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body data-page="checkout"><div id="site-header"></div><main>
+
+<section class="section"><div class="wrap"><p class="eyebrow">Checkout</p><h1 style="font-size:3.2rem">Almost juice time 🍊</h1>
+<div id="checkoutMain"><div class="grid2" style="align-items:start;margin-top:26px">
+<form id="checkoutForm" class="card card-pad"><h3>How are you getting it?</h3>
+<div class="chips"><button type="button" class="chip on" data-mode="pickup">🏃 Pickup — free, ~10 min</button><button type="button" class="chip" data-mode="delivery">🚴 Delivery — 45 min</button></div>
+<div id="pickupFields"><label for="pickupBar">Pickup bar</label><select id="pickupBar"></select>
+<label for="pickupTime">Pickup time</label><select id="pickupTime"><option>As soon as possible (~10 min)</option><option>In 30 minutes</option><option>In 1 hour</option><option>Tomorrow morning, 8am</option></select></div>
+<div id="deliveryFields" style="display:none"><label>Street address</label><input name="address" autocomplete="street-address"><div class="grid2"><div><label>City</label><input name="city" autocomplete="address-level2"></div>
+<div><label>Postcode</label><input name="postcode" autocomplete="postal-code"></div></div></div>
+<h3 style="margin-top:18px">Your details</h3>
+<label>Full name</label><input name="name" required autocomplete="name"><label>Email</label><input name="email" type="email" required autocomplete="email">
+<h3 style="margin-top:18px">Payment</h3><label>Card number</label><input name="card" required inputmode="numeric" autocomplete="cc-number">
+<div class="grid2"><div><label>Expiry (MM/YY)</label><input name="expiry" required autocomplete="cc-exp"></div><div><label>CVC</label><input name="cvc" required inputmode="numeric" autocomplete="cc-csc"></div></div>
+<label>Order note (optional)</label><input name="note">
+<button class="btn" style="width:100%;margin-top:10px" type="submit">Place order</button>
+<p class="muted small" style="text-align:center">🔒 Encrypted checkout · Freshness guaranteed or your next drink is free</p></form>
+<div class="card card-pad"><h3>Order summary</h3><div id="summary"></div>
+<label for="promo" style="margin-top:16px">Promo code</label><div style="display:flex;gap:10px"><input id="promo" style="margin:0" autocomplete="off"><button class="btn ghost smallbtn" id="promoBtn" type="button">Apply</button></div>
+<p class="muted small">New here? <b>FIRSTPRESS</b> takes 20% off your first order. Regulars: <b>FRESH10</b> for 10% off, <b>GLOW15</b> and <b>CLEANSE15</b> for 15% off.</p></div>
+</div></div></div></section>
+</main><div id="site-footer"></div><script src="app.js"></script></body></html>

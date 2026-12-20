@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menu — Juices, Smoothies, Bowls & Shots · PressedFresh</title><meta name="description" content="The full PressedFresh menu: 24 cold-pressed juices, smoothies, bowls, wellness shots and seasonal specials with ingredients, nutrition and dietary flags.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍊</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body data-page="menu"><div id="site-header"></div><main>
+
+<section class="section"><div class="wrap"><p class="eyebrow">The full menu</p><h1 style="font-size:3.4rem">Pressed, blended &amp; bowled</h1>
+<p class="lead">Every drink lists its real ingredients, calories and protein — sizes and add-in prices are on each drink's page. Filter by goal or dietary need, or search an ingredient like “beetroot”.</p>
+<div class="chips" id="catChips"></div>
+<div class="toolbar"><div><label for="q">Search</label><input id="q" type="search" autocomplete="off"></div>
+<div><label for="goal">Goal</label><select id="goal"><option>All</option><option>Energy</option><option>Detox</option><option>Protein</option><option>Glow</option><option>Immunity</option><option>Recovery</option></select></div>
+<div><label for="diet">Dietary</label><select id="diet"><option>All</option><option>Vegan</option><option>Gluten-free</option><option>Dairy-free</option><option>No added sugar</option></select></div>
+<div><label for="sort">Sort</label><select id="sort"><option value="popular">Most popular</option><option value="rating">Highest rated</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="protein">Most protein</option><option value="kcal">Lowest calories</option></select></div>
+<div><label for="maxprice">Max price: <span id="priceOut"></span></label><input type="range" id="maxprice" min="4" max="14" step="0.5" value="14"></div></div>
+<p style="margin-top:14px"><label><input type="checkbox" id="favOnly"> Show my favourites only ❤️</label></p>
+<p class="muted" id="count"></p>
+<div class="grid3" id="grid" style="margin-top:10px"></div>
+<div class="card card-pad" style="margin-top:40px;text-align:center"><h3>Can't decide? Invent it. 🥤</h3><p class="muted">Pick a base, pile in fruit and greens, add boosters — watch price and nutrition update as you build.</p><a class="btn lime" href="builder.html">Open the Smoothie Builder</a></div>
+</div></section>
+</main><div id="site-footer"></div><script src="app.js"></script></body></html>

@@ -1,0 +1,7 @@
+# PressedFresh
+
+A complete juice & smoothie bar website: a 24-drink menu (cold-pressed juices, smoothies & bowls, wellness shots, seasonal specials) with search, category/goal/dietary filters, price slider, sorting and favourites; drink pages with size options, priced add-ins/boosters, live nutrition, ingredients, dietary flags and reviews; a build-your-own Smoothie Builder (base + fruit/greens + boosters, live price/nutrition/sweetness, save creations); 1/3/5-day cleanse plans with the full daily lineup order, who each duration suits and prep guidance; a weekly subscription builder (box size, rhythm, delivery day, focus, 15% off) with skip/pause/resume/cancel in the dashboard; four locations with prominent hours, open-now status and pickup ordering; cart drawer with free-delivery progress; checkout with pickup/delivery, promo codes and order confirmation with tracking stages; accounts with salted SHA-256 hashed passwords in localStorage; dashboard with orders, loyalty stamps (every 10th drink free, redeemable), subscription controls, favourites, saved creations and profile; about, contact, FAQ and policies. Dark/light theme, phone-responsive, bright citrus/coral/lime bubbly design.
+
+Promo codes: FIRSTPRESS (20% off), FRESH10 (10% off), GLOW15 (15% off), CLEANSE15 (15% off).
+
+Static HTML/CSS/JS, GitHub Pages compatible. Images are free-license Pexels photographs stored in `images/` — see `images/SOURCES.md`.
